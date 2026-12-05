@@ -12,6 +12,7 @@ app:quick-quit
 app:snapcart
 app:spamcall070
 app:todayopen
+app:vbt
 app:yt-bulk-downloader
 app:ytdi
 source:appstore

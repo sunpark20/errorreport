@@ -99,6 +99,12 @@ public enum ReportTargets {
         template: "ytdi-bug.yml"
     )
 
+    public static let vbt = ReportTarget(
+        appID: "vbt",
+        displayName: "VBT Pull-up",
+        template: "vbt-bug.yml"
+    )
+
     public static let all: [ReportTarget] = [
         bip0039,
         book,
@@ -116,6 +122,7 @@ public enum ReportTargets {
         todayopen,
         ytBulkDownloader,
         ytdi,
+        vbt,
     ]
 
     public static func target(forAppID appID: String) -> ReportTarget? {
@@ -136,6 +143,7 @@ public enum ReportTargets {
         case "todayopen": return todayopen
         case "yt-bulk-downloader": return ytBulkDownloader
         case "ytdi": return ytdi
+        case "vbt": return vbt
         default: return nil
         }
     }

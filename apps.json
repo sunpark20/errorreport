@@ -328,6 +328,25 @@
       "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=todayopen-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
     },
     {
+      "id": "vbt",
+      "display_name": "VBT Pull-up",
+      "display_name_ko": "VBT 풀업",
+      "tagline_ko": "중량 턱걸이 반복 속도를 카메라로 재는 앱",
+      "platforms": [
+        "ios"
+      ],
+      "min_os": "iOS 17.0+",
+      "version": "0.1.0",
+      "status": "unreleased",
+      "downloads": [],
+      "web": {
+        "privacy": "https://homeninja.vercel.app/privacy/vbt",
+        "support": "https://homeninja.vercel.app/support/vbt"
+      },
+      "report_template": "vbt-bug.yml",
+      "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=vbt-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
+    },
+    {
       "id": "yt-bulk-downloader",
       "display_name": "YT Chita",
       "display_name_ko": "YT Chita",

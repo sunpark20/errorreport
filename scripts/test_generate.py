@@ -20,9 +20,10 @@ class GeneratorTests(unittest.TestCase):
     def test_extra_manifest_preserves_existing_catalog(self):
         original = generate.load_apps(generate.DEFAULT_SHIPPING_ROOT)
         combined = generate.load_apps(generate.DEFAULT_SHIPPING_ROOT, generate.DEFAULT_EXTRA_MANIFESTS)
-        self.assertEqual(len(combined), 16)
-        self.assertEqual([app for app in combined if app["id"] != "longscreenshot"], original)
+        self.assertEqual(len(combined), 17)
+        self.assertEqual([app for app in combined if app["id"] not in generate.EXTRA_APP_IDS], original)
         self.assertEqual(next(app for app in combined if app["id"] == "longscreenshot")["template"], "longscreenshot-bug.yml")
+        self.assertEqual(next(app for app in combined if app["id"] == "vbt")["template"], "vbt-bug.yml")
 
     def test_report_urls_use_only_issue_form_fields(self):
         url = generate.report_url("gnomon-bug.yml")

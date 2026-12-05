@@ -19,8 +19,11 @@ REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SHIPPING_ROOT = Path(os.environ.get("SHIPPING_ROOT", str(REPOSITORY_ROOT.parent.parent / "0.shipping")))
 DEFAULT_SWIFT_OUTPUT = REPOSITORY_ROOT / "Sources" / "ReportKit" / "ReportTargets.generated.swift"
 ISSUE_URL = "https://github.com/sunpark20/errorreport/issues/new"
-DEFAULT_EXTRA_MANIFESTS = (REPOSITORY_ROOT.parent.parent / "longscreenshot" / "shipping.yml",)
-EXTRA_APP_IDS = frozenset({"longscreenshot"})
+DEFAULT_EXTRA_MANIFESTS = (
+    REPOSITORY_ROOT.parent.parent / "longscreenshot" / "shipping.yml",
+    REPOSITORY_ROOT.parent.parent / "vbt" / "shipping.yml",
+)
+EXTRA_APP_IDS = frozenset({"longscreenshot", "vbt"})
 EXPECTED_APP_IDS = frozenset(
     {
         "bip0039",
