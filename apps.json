@@ -2,6 +2,30 @@
   "schema_version": 2,
   "apps": [
     {
+      "id": "airmouse",
+      "display_name": "AirMouse - Hand Gesture",
+      "display_name_ko": "AirMouse",
+      "tagline_ko": "Mac 카메라 앞에서 한 손으로 커서를 움직이고 클릭하는 앱",
+      "platforms": [
+        "macos"
+      ],
+      "min_os": "macOS 14.0+",
+      "version": "1.0.0",
+      "status": "released",
+      "downloads": [
+        {
+          "platform": "macos",
+          "url": "https://apps.apple.com/app/id6836360047"
+        }
+      ],
+      "web": {
+        "privacy": "https://homeninja.vercel.app/privacy/airmouse",
+        "support": "https://homeninja.vercel.app/support/airmouse"
+      },
+      "report_template": "airmouse-bug.yml",
+      "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=airmouse-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
+    },
+    {
       "id": "bip0039",
       "display_name": "BIP-0039 Mnemonic",
       "display_name_ko": "BIP-0039 Mnemonic",
@@ -34,7 +58,7 @@
         "ios"
       ],
       "min_os": "iOS 17.0+",
-      "version": "1.0.2",
+      "version": "1.0.11",
       "status": "released",
       "downloads": [
         {
@@ -57,8 +81,8 @@
       "platforms": [
         "macos"
       ],
-      "min_os": "macOS 12.0+",
-      "version": "1.9.1",
+      "min_os": "macOS 15.0+",
+      "version": "1.10.4",
       "status": "released",
       "downloads": [
         {
@@ -82,7 +106,7 @@
         "ios"
       ],
       "min_os": "iOS 16.0+",
-      "version": "1.0",
+      "version": "1.2",
       "status": "released",
       "downloads": [
         {
@@ -122,6 +146,30 @@
       "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=centuryiris-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
     },
     {
+      "id": "coinflip",
+      "display_name": "Flip·coin",
+      "display_name_ko": "동전·던지기",
+      "tagline_ko": "앞면과 뒷면을 직접 써넣고 던져서 정하는 동전 앱",
+      "platforms": [
+        "ios"
+      ],
+      "min_os": "iOS 18.0+",
+      "version": "1.0.1",
+      "status": "released",
+      "downloads": [
+        {
+          "platform": "ios",
+          "url": "https://apps.apple.com/app/id6841043770"
+        }
+      ],
+      "web": {
+        "privacy": "https://homeninja.vercel.app/privacy/coinflip",
+        "support": "https://homeninja.vercel.app/support/coinflip"
+      },
+      "report_template": "coinflip-bug.yml",
+      "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=coinflip-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
+    },
+    {
       "id": "earth",
       "display_name": "Earth: World Time & Sky",
       "display_name_ko": "Earth: 세계 시간과 하늘",
@@ -147,14 +195,14 @@
     },
     {
       "id": "eatwater",
-      "display_name": "The Bird That Drinks Water",
-      "display_name_ko": "물을 마시는 새",
-      "tagline_ko": "물 마시는 시간을 알려주는 새",
+      "display_name": "The Frog That Drinks Water",
+      "display_name_ko": "물을 마시는 개구리",
+      "tagline_ko": "물 마시는 시간을 알려주는 개구리",
       "platforms": [
         "ios"
       ],
       "min_os": "iOS 26.0+",
-      "version": "1.2",
+      "version": "1.5",
       "status": "released",
       "downloads": [
         {
@@ -178,12 +226,12 @@
         "macos"
       ],
       "min_os": "macOS 15.0+, Apple Silicon",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "status": "released",
       "downloads": [
         {
           "platform": "macos",
-          "url": "https://github.com/sunpark20/gnomon/releases/tag/v1.8.0"
+          "url": "https://github.com/sunpark20/gnomon/releases/tag/v1.9.0"
         }
       ],
       "web": {
@@ -222,7 +270,7 @@
         "android"
       ],
       "min_os": "iOS 17.0+, Android 7.0+",
-      "version": "1.0",
+      "version": "2.0.1",
       "status": "released",
       "downloads": [
         {
@@ -251,7 +299,7 @@
       ],
       "min_os": "macOS 13.0+",
       "version": "2.0.0",
-      "status": "unreleased",
+      "status": "retired",
       "downloads": [],
       "web": {
         "privacy": "https://homeninja.vercel.app/privacy/quickquit",
@@ -269,7 +317,7 @@
         "ios"
       ],
       "min_os": "iOS 18.0+",
-      "version": "2.01",
+      "version": "4.0",
       "status": "released",
       "downloads": [
         {
@@ -293,7 +341,7 @@
         "ios"
       ],
       "min_os": "iOS 16.0+",
-      "version": "1.3",
+      "version": "1.5",
       "status": "released",
       "downloads": [
         {
@@ -310,16 +358,21 @@
     },
     {
       "id": "todayopen",
-      "display_name": "오늘 열었을까",
-      "display_name_ko": "오늘 열었을까",
+      "display_name": "오늘열었나",
+      "display_name_ko": "오늘열었나",
       "tagline_ko": "자주 가는 장소의 오늘 운영 상태와 휴무 확인",
       "platforms": [
         "ios"
       ],
       "min_os": "iOS 17.0+",
-      "version": "1.0",
-      "status": "unreleased",
-      "downloads": [],
+      "version": "1.2",
+      "status": "released",
+      "downloads": [
+        {
+          "platform": "ios",
+          "url": "https://apps.apple.com/app/id6827599792"
+        }
+      ],
       "web": {
         "privacy": "https://homeninja.vercel.app/privacy/todayopen",
         "support": "https://homeninja.vercel.app/support/todayopen"
@@ -356,7 +409,7 @@
         "windows"
       ],
       "min_os": "macOS 10.15+, Windows 10·11 64-bit",
-      "version": "1.5.4",
+      "version": "1.5.7",
       "status": "released",
       "downloads": [
         {

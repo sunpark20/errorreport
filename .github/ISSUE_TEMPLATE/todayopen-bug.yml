@@ -1,6 +1,6 @@
-name: "오늘 열었을까 버그 신고 / Bug report"
-description: "오늘 열었을까에서 발생한 문제를 신고합니다. Report a problem in 오늘 열었을까."
-title: "[오늘 열었을까] "
+name: "오늘열었나 버그 신고 / Bug report"
+description: "오늘열었나에서 발생한 문제를 신고합니다. Report a problem in 오늘열었나."
+title: "[오늘열었나] "
 labels:
   - "app:todayopen"
   - "type:bug"
@@ -47,7 +47,7 @@ body:
     id: version
     attributes:
       label: "앱 버전 / App version"
-      placeholder: "1.0"
+      placeholder: "1.2"
     validations:
       required: true
 

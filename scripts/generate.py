@@ -20,17 +20,20 @@ DEFAULT_SHIPPING_ROOT = Path(os.environ.get("SHIPPING_ROOT", str(REPOSITORY_ROOT
 DEFAULT_SWIFT_OUTPUT = REPOSITORY_ROOT / "Sources" / "ReportKit" / "ReportTargets.generated.swift"
 ISSUE_URL = "https://github.com/sunpark20/errorreport/issues/new"
 DEFAULT_EXTRA_MANIFESTS = (
-    REPOSITORY_ROOT.parent.parent / "longscreenshot" / "shipping.yml",
-    REPOSITORY_ROOT.parent.parent / "vbt" / "shipping.yml",
+    REPOSITORY_ROOT.parents[2] / "3.archive" / "centuryiris" / "shipping.yml",
+    REPOSITORY_ROOT.parents[2] / "3.archive" / "longscreenshot" / "shipping.yml",
+    REPOSITORY_ROOT.parent / "vbt" / "shipping.yml",
+    REPOSITORY_ROOT.parent / "ytdi" / "shipping.yml",
 )
-EXTRA_APP_IDS = frozenset({"longscreenshot", "vbt"})
+EXTRA_APP_IDS = frozenset({"centuryiris", "longscreenshot", "vbt", "ytdi"})
 EXPECTED_APP_IDS = frozenset(
     {
+        "airmouse",
         "bip0039",
         "book",
         "breaklock-timer",
         "callninja",
-        "centuryiris",
+        "coinflip",
         "earth",
         "eatwater",
         "gnomon",
@@ -40,7 +43,6 @@ EXPECTED_APP_IDS = frozenset(
         "spamcall070",
         "todayopen",
         "yt-bulk-downloader",
-        "ytdi",
     }
 )
 COMMON_LABELS = (

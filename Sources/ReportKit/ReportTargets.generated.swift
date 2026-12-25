@@ -3,6 +3,12 @@
 // Do not edit by hand.
 
 public enum ReportTargets {
+    public static let airmouse = ReportTarget(
+        appID: "airmouse",
+        displayName: "AirMouse - Hand Gesture",
+        template: "airmouse-bug.yml"
+    )
+
     public static let bip0039 = ReportTarget(
         appID: "bip0039",
         displayName: "BIP-0039 Mnemonic",
@@ -33,6 +39,12 @@ public enum ReportTargets {
         template: "centuryiris-bug.yml"
     )
 
+    public static let coinflip = ReportTarget(
+        appID: "coinflip",
+        displayName: "Flip·coin",
+        template: "coinflip-bug.yml"
+    )
+
     public static let earth = ReportTarget(
         appID: "earth",
         displayName: "Earth: World Time & Sky",
@@ -41,7 +53,7 @@ public enum ReportTargets {
 
     public static let eatwater = ReportTarget(
         appID: "eatwater",
-        displayName: "The Bird That Drinks Water",
+        displayName: "The Frog That Drinks Water",
         template: "eatwater-bug.yml"
     )
 
@@ -83,8 +95,14 @@ public enum ReportTargets {
 
     public static let todayopen = ReportTarget(
         appID: "todayopen",
-        displayName: "오늘 열었을까",
+        displayName: "오늘열었나",
         template: "todayopen-bug.yml"
+    )
+
+    public static let vbt = ReportTarget(
+        appID: "vbt",
+        displayName: "VBT Pull-up",
+        template: "vbt-bug.yml"
     )
 
     public static let ytBulkDownloader = ReportTarget(
@@ -99,18 +117,14 @@ public enum ReportTargets {
         template: "ytdi-bug.yml"
     )
 
-    public static let vbt = ReportTarget(
-        appID: "vbt",
-        displayName: "VBT Pull-up",
-        template: "vbt-bug.yml"
-    )
-
     public static let all: [ReportTarget] = [
+        airmouse,
         bip0039,
         book,
         breaklockTimer,
         callninja,
         centuryiris,
+        coinflip,
         earth,
         eatwater,
         gnomon,
@@ -120,18 +134,20 @@ public enum ReportTargets {
         snapcart,
         spamcall070,
         todayopen,
+        vbt,
         ytBulkDownloader,
         ytdi,
-        vbt,
     ]
 
     public static func target(forAppID appID: String) -> ReportTarget? {
         switch appID {
+        case "airmouse": return airmouse
         case "bip0039": return bip0039
         case "book": return book
         case "breaklock-timer": return breaklockTimer
         case "callninja": return callninja
         case "centuryiris": return centuryiris
+        case "coinflip": return coinflip
         case "earth": return earth
         case "eatwater": return eatwater
         case "gnomon": return gnomon
@@ -141,9 +157,9 @@ public enum ReportTargets {
         case "snapcart": return snapcart
         case "spamcall070": return spamcall070
         case "todayopen": return todayopen
+        case "vbt": return vbt
         case "yt-bulk-downloader": return ytBulkDownloader
         case "ytdi": return ytdi
-        case "vbt": return vbt
         default: return nil
         }
     }

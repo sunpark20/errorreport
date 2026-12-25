@@ -1,6 +1,6 @@
-name: "The Bird That Drinks Water 버그 신고 / Bug report"
-description: "The Bird That Drinks Water에서 발생한 문제를 신고합니다. Report a problem in The Bird That Drinks Water."
-title: "[The Bird That Drinks Water] "
+name: "The Frog That Drinks Water 버그 신고 / Bug report"
+description: "The Frog That Drinks Water에서 발생한 문제를 신고합니다. Report a problem in The Frog That Drinks Water."
+title: "[The Frog That Drinks Water] "
 labels:
   - "app:eatwater"
   - "type:bug"
@@ -47,7 +47,7 @@ body:
     id: version
     attributes:
       label: "앱 버전 / App version"
-      placeholder: "1.2"
+      placeholder: "1.5"
     validations:
       required: true
 

@@ -1,8 +1,10 @@
+app:airmouse
 app:bip0039
 app:book
 app:breaklock-timer
 app:callninja
 app:centuryiris
+app:coinflip
 app:earth
 app:eatwater
 app:gnomon
