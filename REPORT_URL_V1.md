@@ -1,8 +1,24 @@
 # Report URL v1
 
-앱과 중앙 GitHub Issue Form 사이의 플랫폼 독립 계약입니다. Swift Package나 특정 UI 프레임워크가 아니라 이 문서의 URL과 필드 ID가 공통 자산입니다.
+앱과 신고 양식 사이의 플랫폼 독립 계약입니다. Swift Package나 특정 UI 프레임워크가 아니라 이 문서의 URL과 필드 ID가 공통 자산입니다.
 
-## GitHub URL
+## 신고 양식 URL (앱이 여는 주소)
+
+```text
+https://ninjaturtle.win/report
+?app={app.id}
+&version={version}
+&build={build}
+&os={os}
+&device={device}
+```
+
+- 새로 내는 앱은 모두 이 주소를 연다. 로그인이 필요 없고 보낸 내용은 공개되지 않는다.
+- `app`은 `shipping.yml`의 `app.id`다. 틀려도 양식은 열리고 앱만 선택되지 않으므로, 열어서 앱이 골라져 있는지 확인한다.
+- 양식에 `diagnostics` 칸은 없다. 보내지 않는다.
+- 값의 규칙은 아래 GitHub URL과 같다. `+`는 `%2B`로 바꾼다(양식이 빈칸으로 읽는다).
+
+## GitHub URL (이미 설치된 앱)
 
 ```text
 https://github.com/sunpark20/errorreport/issues/new
@@ -21,9 +37,9 @@ https://github.com/sunpark20/errorreport/issues/new
 - 앱 버전이나 OS를 읽지 못하면 빈 문자열 대신 `unknown`을 사용한다.
 - 전화번호, 이메일, 사용자 파일 경로, 기기 이름·시리얼, 원본 로그는 자동 입력하지 않는다.
 
-## 비GitHub 사용자
+## 신고 경로
 
-오류 신고는 GitHub Issue Form 한 경로로만 받습니다. GitHub 계정이 필요할 수 있습니다.
+앱은 위의 신고 양식 하나로 안내합니다. GitHub Issue Form은 이미 설치된 앱의 버튼이 가리키고, 양식이 실패했을 때 보여 줄 곳이라 닫지 않습니다. 이메일 신고 경로는 만들지 않습니다.
 
 App Store 리뷰와 TestFlight 피드백은 개발자가 별도로 확인할 수 있는 보조 감지 채널일 뿐, 사용자를 안내하는 신고 경로가 아닙니다.
 
@@ -70,4 +86,5 @@ schema v2의 공개 필드에서 생성되는 산출물은 다음과 같다.
 ## 변경 이력
 
 - v1.1 — 이메일 폴백 제거
+- v2.1 — 앱이 여는 주소를 로그인 없는 신고 양식(`ninjaturtle.win/report`)으로 바꿈. GitHub URL은 이미 설치된 앱을 위해 유지
 - v2.0 — `shipping.yml`을 공개 앱 레지스트리의 단일 원천으로 확장

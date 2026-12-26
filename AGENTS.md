@@ -1,11 +1,11 @@
 # errorreport 작업 규칙
 
-이 저장소는 공개 GitHub Issue Form 신고 허브다. `shipping.yml`과 생성기 산출물의 일관성을 우선한다.
+이 저장소는 앱의 신고 버튼이 쓰는 `ReportKit`과 공개 GitHub Issue Form을 둔다. 앱은 로그인 없이 쓰는 양식(`https://ninjaturtle.win/report`, HOMEninja 저장소)을 연다. GitHub 양식은 이미 설치된 앱과 그 양식이 실패했을 때를 위해 닫지 않는다. `shipping.yml`과 생성기 산출물의 일관성을 우선한다.
 
 ## 불변 조건
 
-1. 신고 URL에는 `labels=`나 `body=`를 넣지 않는다. 라벨은 Issue Form YAML의 top-level `labels:`만 사용한다.
-2. URL 쿼리 이름은 `template`, `version`, `build`, `os`, `device`, `diagnostics`만 사용하고 폼 필드 ID와 일치시킨다.
+1. GitHub 신고 URL에는 `labels=`나 `body=`를 넣지 않는다. 라벨은 Issue Form YAML의 top-level `labels:`만 사용한다.
+2. GitHub URL의 쿼리 이름은 `template`, `version`, `build`, `os`, `device`, `diagnostics`만 사용하고 폼 필드 ID와 일치시킨다. 새 양식의 쿼리는 `app`(= `app.id`), `version`, `build`, `os`, `device`만 쓴다.
 3. 전화번호, 이메일, 실명, 사용자 파일 경로, 기기 이름·시리얼, 원본 로그는 자동 입력하지 않는다. `device`는 일반 종류만, `diagnostics`는 200자 이하이며 값을 읽지 못하면 `unknown`을 쓴다.
 4. 이메일 신고 경로는 만들거나 되살리지 않는다. 메일 URL 스킴과 신고용 이메일 주소를 코드·문서·UI에 넣지 않는다.
 5. 공개 산출물에 비공개 저장소 이름이나 로컬 경로를 넣지 않는다. 특히 `jangbogo`, `restlocktimer`, `ytninza`, `YT-Chita-source-archive`를 노출하지 않는다.

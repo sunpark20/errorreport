@@ -390,8 +390,8 @@ def render_readme(apps: list[dict[str, Any]]) -> str:
         "<!-- BEGIN GENERATED REPORT LINKS -->\n"
         f"{links}\n"
         "<!-- END GENERATED REPORT LINKS -->\n\n"
-        "앱 안의 **GitHub에 신고 / Report on GitHub** 버튼을 사용하면 앱 버전과 운영체제 정보가 자동으로 채워집니다.\n"
-        "Using the in-app report button pre-fills the app version and operating-system details.\n"
+        "GitHub 계정이 없으면 [신고 양식](https://ninjaturtle.win/report)으로 보낼 수 있습니다. 로그인이 필요 없고 내용은 공개되지 않습니다. 앱의 신고 버튼은 앱 버전과 운영체제 정보를 채워 이 양식을 엽니다.\n"
+        "No GitHub account? Use the [report form](https://ninjaturtle.win/report): no sign-in, and reports are not made public. The in-app report button opens it with the app version and operating-system details filled in.\n"
     )
 
 

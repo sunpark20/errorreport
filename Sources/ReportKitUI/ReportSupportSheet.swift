@@ -22,15 +22,15 @@ public struct ReportSupportSheet: View {
         NavigationStack {
             Form {
                 Section {
-                    Text("오류 신고는 하나의 공개 GitHub 저장소에서 관리합니다. Bug reports are managed in one public GitHub tracker.")
-                    Text("GitHub 계정으로 신고합니다. 실제 전화번호, 이메일, 원본 로그 등 민감정보는 올리지 마세요.")
+                    Text("로그인 없이 보낼 수 있습니다. 내용은 공개되지 않습니다.\nNo sign-in needed. Your report is not made public.")
+                    Text("비밀번호와 인증번호는 적지 마세요. Please leave out passwords and verification codes.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
 
                 Section("문제 신고 / Report a problem") {
-                    Button(action: openGitHubReport) {
-                        Label("GitHub에 신고 / Report on GitHub", systemImage: "ladybug")
+                    Button(action: openReport) {
+                        Label("신고 양식 열기 / Open the report form", systemImage: "ladybug")
                     }
                     Button(action: copyAppInfo) {
                         Label("앱 정보 복사 / Copy app info", systemImage: "doc.on.doc")
@@ -67,8 +67,8 @@ public struct ReportSupportSheet: View {
         .presentationDetents([.medium, .large])
     }
 
-    private func openGitHubReport() {
-        guard let link = target.github(metadata: metadata) else {
+    private func openReport() {
+        guard let link = target.report(metadata: metadata) else {
             status = .unavailable
             return
         }

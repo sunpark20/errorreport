@@ -27,8 +27,8 @@ This repository is the public bug-reporting hub for apps published by Sunguk.
 - [YTDI 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=ytdi-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 <!-- END GENERATED REPORT LINKS -->
 
-앱 안의 **GitHub에 신고 / Report on GitHub** 버튼을 사용하면 앱 버전과 운영체제 정보가 자동으로 채워집니다.
-Using the in-app report button pre-fills the app version and operating-system details.
+GitHub 계정이 없으면 [신고 양식](https://ninjaturtle.win/report)으로 보낼 수 있습니다. 로그인이 필요 없고 내용은 공개되지 않습니다. 앱의 신고 버튼은 앱 버전과 운영체제 정보를 채워 이 양식을 엽니다.
+No GitHub account? Use the [report form](https://ninjaturtle.win/report): no sign-in, and reports are not made public. The in-app report button opens it with the app version and operating-system details filled in.
 
 ## 공개 범위 / Public visibility
 
@@ -49,14 +49,14 @@ Every report is reviewed by a person first. User-submitted content never trigger
 
 ## Swift Package / ReportKit
 
-이 저장소에는 앱에서 공개 GitHub Issue Form을 여는 `ReportKit`과 선택적인 SwiftUI 모듈 `ReportKitUI`가 포함되어 있습니다.
+이 저장소에는 앱에서 신고 양식을 여는 `ReportKit`과 선택적인 SwiftUI 모듈 `ReportKitUI`가 포함되어 있습니다.
 The repository also ships the `ReportKit` Swift package and its optional `ReportKitUI` SwiftUI module.
 
 ```swift
 import ReportKit
 
 let target = ReportTargets.gnomon
-if let link = target.github(metadata: .current()) {
+if let link = target.report(metadata: .current()) {
     ReportOpener.open(link)
 }
 ```
