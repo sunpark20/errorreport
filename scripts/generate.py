@@ -22,8 +22,8 @@ ISSUE_URL = "https://github.com/sunpark20/errorreport/issues/new"
 DEFAULT_EXTRA_MANIFESTS = (
     REPOSITORY_ROOT.parents[2] / "3.archive" / "centuryiris" / "shipping.yml",
     REPOSITORY_ROOT.parents[2] / "3.archive" / "longscreenshot" / "shipping.yml",
-    REPOSITORY_ROOT.parent / "vbt" / "shipping.yml",
-    REPOSITORY_ROOT.parent / "ytdi" / "shipping.yml",
+    REPOSITORY_ROOT.parents[1] / "1. myapp" / "vbt" / "shipping.yml",
+    REPOSITORY_ROOT.parents[1] / "1. myapp" / "ytdi" / "shipping.yml",
 )
 EXTRA_APP_IDS = frozenset({"centuryiris", "longscreenshot", "vbt", "ytdi"})
 EXPECTED_APP_IDS = frozenset(
