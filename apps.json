@@ -298,9 +298,14 @@
         "macos"
       ],
       "min_os": "macOS 13.0+",
-      "version": "2.0.0",
-      "status": "retired",
-      "downloads": [],
+      "version": "1.0.0",
+      "status": "released",
+      "downloads": [
+        {
+          "platform": "macos",
+          "url": "https://github.com/sunpark20/qq/releases/latest"
+        }
+      ],
       "web": {
         "privacy": "https://homeninja.vercel.app/privacy/quickquit",
         "support": "https://homeninja.vercel.app/support/quickquit"
