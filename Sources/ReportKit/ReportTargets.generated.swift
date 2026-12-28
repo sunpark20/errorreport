@@ -75,6 +75,12 @@ public enum ReportTargets {
         template: "memory-palace-bug.yml"
     )
 
+    public static let offlineplayer = ReportTarget(
+        appID: "offlineplayer",
+        displayName: "Offline Player",
+        template: "offlineplayer-bug.yml"
+    )
+
     public static let quickQuit = ReportTarget(
         appID: "quick-quit",
         displayName: "Quick Quit",
@@ -130,6 +136,7 @@ public enum ReportTargets {
         gnomon,
         longscreenshot,
         memoryPalace,
+        offlineplayer,
         quickQuit,
         snapcart,
         spamcall070,
@@ -153,6 +160,7 @@ public enum ReportTargets {
         case "gnomon": return gnomon
         case "longscreenshot": return longscreenshot
         case "memory-palace": return memoryPalace
+        case "offlineplayer": return offlineplayer
         case "quick-quit": return quickQuit
         case "snapcart": return snapcart
         case "spamcall070": return spamcall070

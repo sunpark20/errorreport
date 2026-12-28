@@ -106,7 +106,7 @@
         "ios"
       ],
       "min_os": "iOS 16.0+",
-      "version": "1.2",
+      "version": "1.4",
       "status": "released",
       "downloads": [
         {
@@ -226,12 +226,12 @@
         "macos"
       ],
       "min_os": "macOS 15.0+, Apple Silicon",
-      "version": "1.9.0",
+      "version": "1.9.1",
       "status": "released",
       "downloads": [
         {
           "platform": "macos",
-          "url": "https://github.com/sunpark20/gnomon/releases/tag/v1.9.0"
+          "url": "https://github.com/sunpark20/gnomon/releases/tag/v1.9.1"
         }
       ],
       "web": {
@@ -288,6 +288,25 @@
       },
       "report_template": "memory-palace-bug.yml",
       "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=memory-palace-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
+    },
+    {
+      "id": "offlineplayer",
+      "display_name": "Offline Player",
+      "display_name_ko": "오프라인 플레이어",
+      "tagline_ko": "누르면 클래식이나 로파이가 바로 나오는 오프라인 음악 앱",
+      "platforms": [
+        "ios"
+      ],
+      "min_os": "iOS 17.0+",
+      "version": "0.1",
+      "status": "unreleased",
+      "downloads": [],
+      "web": {
+        "privacy": "https://homeninja.vercel.app/privacy/offlineplayer",
+        "support": "https://homeninja.vercel.app/support/offlineplayer"
+      },
+      "report_template": "offlineplayer-bug.yml",
+      "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=offlineplayer-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
     },
     {
       "id": "quick-quit",

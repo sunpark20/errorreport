@@ -38,6 +38,7 @@ EXPECTED_APP_IDS = frozenset(
         "eatwater",
         "gnomon",
         "memory-palace",
+        "offlineplayer",
         "quick-quit",
         "snapcart",
         "spamcall070",
