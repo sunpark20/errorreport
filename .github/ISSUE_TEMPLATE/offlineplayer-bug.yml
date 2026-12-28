@@ -1,6 +1,6 @@
-name: "Offline Player 버그 신고 / Bug report"
-description: "Offline Player에서 발생한 문제를 신고합니다. Report a problem in Offline Player."
-title: "[Offline Player] "
+name: "mm 버그 신고 / Bug report"
+description: "mm에서 발생한 문제를 신고합니다. Report a problem in mm."
+title: "[mm] "
 labels:
   - "app:offlineplayer"
   - "type:bug"

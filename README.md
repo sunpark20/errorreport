@@ -18,7 +18,7 @@ This repository is the public bug-reporting hub for apps published by Sunguk.
 - [Gnomon 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=gnomon-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [LongScreenshot 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=longscreenshot-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [기억의궁전 뇌모닉 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=memory-palace-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
-- [Offline Player 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=offlineplayer-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
+- [mm 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=offlineplayer-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [Quick Quit 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=quick-quit-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [List to Contacts 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=rostersnap-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [SnapCart Grocery Calculator 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=snapcart-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)

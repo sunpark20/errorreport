@@ -77,7 +77,7 @@ public enum ReportTargets {
 
     public static let offlineplayer = ReportTarget(
         appID: "offlineplayer",
-        displayName: "Offline Player",
+        displayName: "mm",
         template: "offlineplayer-bug.yml"
     )
 

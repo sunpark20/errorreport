@@ -291,8 +291,8 @@
     },
     {
       "id": "offlineplayer",
-      "display_name": "Offline Player",
-      "display_name_ko": "오프라인 플레이어",
+      "display_name": "mm",
+      "display_name_ko": "mm",
       "tagline_ko": "누르면 클래식이나 로파이가 바로 나오는 오프라인 음악 앱",
       "platforms": [
         "ios"
