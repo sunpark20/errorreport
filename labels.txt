@@ -12,6 +12,7 @@ app:longscreenshot
 app:memory-palace
 app:offlineplayer
 app:quick-quit
+app:rostersnap
 app:snapcart
 app:spamcall070
 app:todayopen

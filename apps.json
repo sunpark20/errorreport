@@ -333,6 +333,25 @@
       "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=quick-quit-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
     },
     {
+      "id": "rostersnap",
+      "display_name": "List to Contacts",
+      "display_name_ko": "통째로 연락처 추가",
+      "tagline_ko": "종이 명단을 찍어 한 번에 저장",
+      "platforms": [
+        "ios"
+      ],
+      "min_os": "iOS 18.0+",
+      "version": "1.0",
+      "status": "unreleased",
+      "downloads": [],
+      "web": {
+        "privacy": "https://homeninja.vercel.app/privacy/rostersnap",
+        "support": "https://homeninja.vercel.app/support/rostersnap"
+      },
+      "report_template": "rostersnap-bug.yml",
+      "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=rostersnap-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
+    },
+    {
       "id": "snapcart",
       "display_name": "SnapCart Grocery Calculator",
       "display_name_ko": "찰칵 장값 계산기",

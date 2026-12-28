@@ -87,6 +87,12 @@ public enum ReportTargets {
         template: "quick-quit-bug.yml"
     )
 
+    public static let rostersnap = ReportTarget(
+        appID: "rostersnap",
+        displayName: "List to Contacts",
+        template: "rostersnap-bug.yml"
+    )
+
     public static let snapcart = ReportTarget(
         appID: "snapcart",
         displayName: "SnapCart Grocery Calculator",
@@ -138,6 +144,7 @@ public enum ReportTargets {
         memoryPalace,
         offlineplayer,
         quickQuit,
+        rostersnap,
         snapcart,
         spamcall070,
         todayopen,
@@ -162,6 +169,7 @@ public enum ReportTargets {
         case "memory-palace": return memoryPalace
         case "offlineplayer": return offlineplayer
         case "quick-quit": return quickQuit
+        case "rostersnap": return rostersnap
         case "snapcart": return snapcart
         case "spamcall070": return spamcall070
         case "todayopen": return todayopen
