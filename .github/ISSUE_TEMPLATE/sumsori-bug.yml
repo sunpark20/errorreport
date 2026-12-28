@@ -1,6 +1,6 @@
-name: "Sumsori 버그 신고 / Bug report"
-description: "Sumsori에서 발생한 문제를 신고합니다. Report a problem in Sumsori."
-title: "[Sumsori] "
+name: "Breathtone 버그 신고 / Bug report"
+description: "Breathtone에서 발생한 문제를 신고합니다. Report a problem in Breathtone."
+title: "[Breathtone] "
 labels:
   - "app:sumsori"
   - "type:bug"

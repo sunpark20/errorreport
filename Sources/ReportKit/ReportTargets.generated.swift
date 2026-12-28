@@ -107,7 +107,7 @@ public enum ReportTargets {
 
     public static let sumsori = ReportTarget(
         appID: "sumsori",
-        displayName: "Sumsori",
+        displayName: "Breathtone",
         template: "sumsori-bug.yml"
     )
 
