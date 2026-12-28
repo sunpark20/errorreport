@@ -105,6 +105,12 @@ public enum ReportTargets {
         template: "spamcall070-bug.yml"
     )
 
+    public static let sumsori = ReportTarget(
+        appID: "sumsori",
+        displayName: "Sumsori",
+        template: "sumsori-bug.yml"
+    )
+
     public static let todayopen = ReportTarget(
         appID: "todayopen",
         displayName: "오늘열었나",
@@ -147,6 +153,7 @@ public enum ReportTargets {
         rostersnap,
         snapcart,
         spamcall070,
+        sumsori,
         todayopen,
         vbt,
         ytBulkDownloader,
@@ -172,6 +179,7 @@ public enum ReportTargets {
         case "rostersnap": return rostersnap
         case "snapcart": return snapcart
         case "spamcall070": return spamcall070
+        case "sumsori": return sumsori
         case "todayopen": return todayopen
         case "vbt": return vbt
         case "yt-bulk-downloader": return ytBulkDownloader

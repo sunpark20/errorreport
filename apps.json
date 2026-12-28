@@ -400,6 +400,25 @@
       "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=spamcall070-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
     },
     {
+      "id": "sumsori",
+      "display_name": "Sumsori",
+      "display_name_ko": "숨소리",
+      "tagline_ko": "주파수마다 크기를 골라 만드는 소음과 숨 안내",
+      "platforms": [
+        "ios"
+      ],
+      "min_os": "iOS 26.0+",
+      "version": "1.0",
+      "status": "unreleased",
+      "downloads": [],
+      "web": {
+        "privacy": "https://homeninja.vercel.app/privacy/sumsori",
+        "support": "https://homeninja.vercel.app/support/sumsori"
+      },
+      "report_template": "sumsori-bug.yml",
+      "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=sumsori-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
+    },
+    {
       "id": "todayopen",
       "display_name": "오늘열었나",
       "display_name_ko": "오늘열었나",

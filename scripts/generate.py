@@ -43,6 +43,7 @@ EXPECTED_APP_IDS = frozenset(
         "quick-quit",
         "snapcart",
         "spamcall070",
+        "sumsori",
         "todayopen",
         "yt-bulk-downloader",
     }

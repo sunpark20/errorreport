@@ -23,6 +23,7 @@ This repository is the public bug-reporting hub for apps published by Sunguk.
 - [List to Contacts 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=rostersnap-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [SnapCart Grocery Calculator 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=snapcart-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [SpamCall070 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=spamcall070-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
+- [Sumsori 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=sumsori-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [오늘열었나 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=todayopen-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [VBT Pull-up 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=vbt-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [YT Chita 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=yt-bulk-downloader-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)

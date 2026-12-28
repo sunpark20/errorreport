@@ -15,6 +15,7 @@ app:quick-quit
 app:rostersnap
 app:snapcart
 app:spamcall070
+app:sumsori
 app:todayopen
 app:vbt
 app:yt-bulk-downloader
