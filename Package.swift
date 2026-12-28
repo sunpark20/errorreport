@@ -15,6 +15,6 @@ let package = Package(
     targets: [
         .target(name: "ReportKit"),
         .target(name: "ReportKitUI", dependencies: ["ReportKit"]),
-        .testTarget(name: "ReportKitTests", dependencies: ["ReportKit"]),
+        .testTarget(name: "ReportKitTests", dependencies: ["ReportKit", "ReportKitUI"]),
     ]
 )

@@ -5,13 +5,16 @@ import SwiftUI
 public struct ReportSupportSheet: View {
     private let target: ReportTarget
     private let diagnostics: String?
+    private let text: ReportText
 
     @Environment(\.dismiss) private var dismiss
-    @State private var status: ReportOpener.Status?
+    @State private var message: String?
 
-    public init(target: ReportTarget, diagnostics: String? = nil) {
+    /// - Parameter language: Pass the chosen code (`ko`, `zh-Hans`) only when the app has its own language setting. nil follows the app's language.
+    public init(target: ReportTarget, diagnostics: String? = nil, language: String? = nil) {
         self.target = target
         self.diagnostics = diagnostics
+        text = .words(for: language)
     }
 
     private var metadata: ReportMetadata {
@@ -22,26 +25,26 @@ public struct ReportSupportSheet: View {
         NavigationStack {
             Form {
                 Section {
-                    Text("로그인 없이 보낼 수 있습니다. 내용은 공개되지 않습니다.\nNo sign-in needed. Your report is not made public.")
-                    Text("비밀번호와 인증번호는 적지 마세요. Please leave out passwords and verification codes.")
+                    Text(text.privacy)
+                    Text(text.secrets)
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
 
-                Section("문제 신고 / Report a problem") {
+                Section {
                     Button(action: openReport) {
-                        Label("신고 양식 열기 / Open the report form", systemImage: "ladybug")
+                        Label(text.openForm, systemImage: "ladybug")
                     }
                     Button(action: copyAppInfo) {
-                        Label("앱 정보 복사 / Copy app info", systemImage: "doc.on.doc")
+                        Label(text.copyInfo, systemImage: "doc.on.doc")
                     }
                 }
 
-                Section("앱 정보 / App information") {
-                    LabeledContent("버전 / Version", value: metadata.version)
-                    LabeledContent("빌드 / Build", value: metadata.build)
-                    LabeledContent("운영체제 / OS", value: metadata.os)
-                    LabeledContent("기기 종류 / Device", value: metadata.device)
+                Section(text.appInfo) {
+                    LabeledContent(text.version, value: metadata.version)
+                    LabeledContent(text.build, value: metadata.build)
+                    LabeledContent(text.system, value: metadata.os)
+                    LabeledContent(text.device, value: metadata.device)
                     if let diagnostics, !diagnostics.isEmpty {
                         Text(diagnostics)
                             .font(.caption.monospaced())
@@ -49,7 +52,7 @@ public struct ReportSupportSheet: View {
                     }
                 }
 
-                if let message = status?.userMessage {
+                if let message {
                     Section {
                         Text(message)
                             .font(.footnote)
@@ -57,10 +60,10 @@ public struct ReportSupportSheet: View {
                     }
                 }
             }
-            .navigationTitle("앱 정보 및 문제 신고")
+            .navigationTitle(text.title)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
-                    Button("완료 / Done") { dismiss() }
+                    Button(text.done) { dismiss() }
                 }
             }
         }
@@ -69,14 +72,18 @@ public struct ReportSupportSheet: View {
 
     private func openReport() {
         guard let link = target.report(metadata: metadata) else {
-            status = .unavailable
+            message = text.unavailable
             return
         }
-        status = ReportOpener.open(link)
+        message = switch ReportOpener.open(link) {
+        case .opened: nil
+        case .copiedToClipboard: text.linkCopied
+        case .unavailable: text.unavailable
+        }
     }
 
     private func copyAppInfo() {
-        status = ReportOpener.copy(appInfoText)
+        message = ReportOpener.copy(appInfoText) == .copiedToClipboard ? text.infoCopied : text.unavailable
     }
 
     private var appInfoText: String {
