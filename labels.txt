@@ -10,8 +10,10 @@ app:eatwater
 app:gnomon
 app:longscreenshot
 app:memory-palace
+app:musktalks
 app:offlineplayer
 app:quick-quit
+app:recallbox
 app:rostersnap
 app:snapcart
 app:spamcall070

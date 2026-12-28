@@ -75,6 +75,12 @@ public enum ReportTargets {
         template: "memory-palace-bug.yml"
     )
 
+    public static let musktalks = ReportTarget(
+        appID: "musktalks",
+        displayName: "Musk Talks",
+        template: "musktalks-bug.yml"
+    )
+
     public static let offlineplayer = ReportTarget(
         appID: "offlineplayer",
         displayName: "mm",
@@ -85,6 +91,12 @@ public enum ReportTargets {
         appID: "quick-quit",
         displayName: "Quick Quit",
         template: "quick-quit-bug.yml"
+    )
+
+    public static let recallbox = ReportTarget(
+        appID: "recallbox",
+        displayName: "RecallBox",
+        template: "recallbox-bug.yml"
     )
 
     public static let rostersnap = ReportTarget(
@@ -148,8 +160,10 @@ public enum ReportTargets {
         gnomon,
         longscreenshot,
         memoryPalace,
+        musktalks,
         offlineplayer,
         quickQuit,
+        recallbox,
         rostersnap,
         snapcart,
         spamcall070,
@@ -174,8 +188,10 @@ public enum ReportTargets {
         case "gnomon": return gnomon
         case "longscreenshot": return longscreenshot
         case "memory-palace": return memoryPalace
+        case "musktalks": return musktalks
         case "offlineplayer": return offlineplayer
         case "quick-quit": return quickQuit
+        case "recallbox": return recallbox
         case "rostersnap": return rostersnap
         case "snapcart": return snapcart
         case "spamcall070": return spamcall070

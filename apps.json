@@ -290,6 +290,35 @@
       "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=memory-palace-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
     },
     {
+      "id": "musktalks",
+      "display_name": "Musk Talks",
+      "display_name_ko": "머스크 인터뷰",
+      "tagline_ko": "그때 한 말, 몇 년 뒤의 결과",
+      "platforms": [
+        "ios",
+        "macos"
+      ],
+      "min_os": "iOS 17.0+, macOS 14.0+",
+      "version": "1.0",
+      "status": "unreleased",
+      "downloads": [
+        {
+          "platform": "ios",
+          "url": "https://apps.apple.com/app/id6853165792"
+        },
+        {
+          "platform": "macos",
+          "url": "https://apps.apple.com/app/id6853165792"
+        }
+      ],
+      "web": {
+        "privacy": "https://elon.ninjaturtle.win/privacy",
+        "support": "https://elon.ninjaturtle.win/support"
+      },
+      "report_template": "musktalks-bug.yml",
+      "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=musktalks-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
+    },
+    {
       "id": "offlineplayer",
       "display_name": "mm",
       "display_name_ko": "mm",
@@ -300,7 +329,12 @@
       "min_os": "iOS 17.0+",
       "version": "0.1",
       "status": "unreleased",
-      "downloads": [],
+      "downloads": [
+        {
+          "platform": "ios",
+          "url": "https://apps.apple.com/app/id6853168823"
+        }
+      ],
       "web": {
         "privacy": "https://homeninja.vercel.app/privacy/offlineplayer",
         "support": "https://homeninja.vercel.app/support/offlineplayer"
@@ -333,6 +367,30 @@
       "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=quick-quit-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
     },
     {
+      "id": "recallbox",
+      "display_name": "RecallBox",
+      "display_name_ko": "암기상자",
+      "tagline_ko": "찍어서 모으고 손목에서 복습",
+      "platforms": [
+        "ios"
+      ],
+      "min_os": "iOS 17.0+",
+      "version": "1.0",
+      "status": "unreleased",
+      "downloads": [
+        {
+          "platform": "ios",
+          "url": "https://apps.apple.com/app/id6852747930"
+        }
+      ],
+      "web": {
+        "privacy": "https://homeninja.vercel.app/privacy/recallbox",
+        "support": "https://homeninja.vercel.app/support/recallbox"
+      },
+      "report_template": "recallbox-bug.yml",
+      "report_url": "https://github.com/sunpark20/errorreport/issues/new?template=recallbox-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown"
+    },
+    {
       "id": "rostersnap",
       "display_name": "List to Contacts",
       "display_name_ko": "통째로 연락처 추가",
@@ -343,7 +401,12 @@
       "min_os": "iOS 18.0+",
       "version": "1.0",
       "status": "unreleased",
-      "downloads": [],
+      "downloads": [
+        {
+          "platform": "ios",
+          "url": "https://apps.apple.com/app/id6853097393"
+        }
+      ],
       "web": {
         "privacy": "https://homeninja.vercel.app/privacy/rostersnap",
         "support": "https://homeninja.vercel.app/support/rostersnap"
@@ -410,7 +473,12 @@
       "min_os": "iOS 26.0+",
       "version": "1.0",
       "status": "unreleased",
-      "downloads": [],
+      "downloads": [
+        {
+          "platform": "ios",
+          "url": "https://apps.apple.com/app/id6853165214"
+        }
+      ],
       "web": {
         "privacy": "https://homeninja.vercel.app/privacy/sumsori",
         "support": "https://homeninja.vercel.app/support/sumsori"
