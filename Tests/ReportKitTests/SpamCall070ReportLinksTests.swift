@@ -42,4 +42,17 @@ final class SpamCall070ReportLinksTests: XCTestCase {
         XCTAssertEqual(values["device"], "unknown")
         XCTAssertEqual(values["diagnostics"], "unknown")
     }
+
+    func testPublicGitHubLinkLeavesOutTheModelAndNewValues() throws {
+        for device in ["iPhone 13 mini", "iPhone99,1"] {
+            let metadata = ReportMetadata(
+                version: "1", build: "1", os: "iOS 18.6", device: device, errorCodes: ["11"], storage: "12.3GB"
+            )
+            let link = try XCTUnwrap(target.github(metadata: metadata))
+            let items = try XCTUnwrap(URLComponents(url: link.url, resolvingAgainstBaseURL: false)?.queryItems)
+            XCTAssertEqual(items.first { $0.name == "device" }?.value, "iPhone")
+            XCTAssertEqual(Set(items.map(\.name)), ["template", "version", "build", "os", "device", "diagnostics"])
+            XCTAssertNil(link.url.fragment)
+        }
+    }
 }

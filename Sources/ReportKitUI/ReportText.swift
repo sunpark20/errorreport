@@ -12,6 +12,8 @@ struct ReportText: Equatable {
     let build: String
     let system: String
     let device: String
+    let errorCodes: String
+    let storage: String
     let done: String
     let infoCopied: String
     let linkCopied: String
@@ -41,7 +43,9 @@ struct ReportText: Equatable {
             version: "버전",
             build: "빌드",
             system: "운영체제",
-            device: "기기 종류",
+            device: "기종",
+            errorCodes: "오류 번호",
+            storage: "남은 저장 공간",
             done: "완료",
             infoCopied: "앱 정보를 복사했습니다.",
             linkCopied: "신고 양식을 열 수 없어 주소를 복사했습니다. 브라우저에 붙여 넣어 주세요.",
@@ -58,6 +62,8 @@ struct ReportText: Equatable {
             build: "Build",
             system: "System",
             device: "Device",
+            errorCodes: "Error code",
+            storage: "Free space",
             done: "Done",
             infoCopied: "App info copied.",
             linkCopied: "The report form couldn’t be opened, so its address was copied. Paste it into a browser.",
@@ -73,7 +79,9 @@ struct ReportText: Equatable {
             version: "バージョン",
             build: "ビルド",
             system: "OS",
-            device: "デバイスの種類",
+            device: "機種",
+            errorCodes: "エラー番号",
+            storage: "空き容量",
             done: "完了",
             infoCopied: "アプリ情報をコピーしました。",
             linkCopied: "報告フォームを開けないため、アドレスをコピーしました。ブラウザに貼り付けてください。",
@@ -89,7 +97,9 @@ struct ReportText: Equatable {
             version: "版本",
             build: "构建版本",
             system: "系统",
-            device: "设备类型",
+            device: "设备型号",
+            errorCodes: "错误代码",
+            storage: "剩余存储空间",
             done: "完成",
             infoCopied: "已复制 App 信息。",
             linkCopied: "无法打开反馈表单，已复制网址。请粘贴到浏览器中打开。",
@@ -106,6 +116,8 @@ struct ReportText: Equatable {
             build: "Compilación",
             system: "Sistema",
             device: "Dispositivo",
+            errorCodes: "Código de error",
+            storage: "Espacio libre",
             done: "Listo",
             infoCopied: "Se copiaron los datos de la app.",
             linkCopied: "No se pudo abrir el formulario, así que se copió la dirección. Pégala en un navegador.",
@@ -122,6 +134,8 @@ struct ReportText: Equatable {
             build: "Build",
             system: "Système",
             device: "Appareil",
+            errorCodes: "Code d’erreur",
+            storage: "Espace libre",
             done: "Terminé",
             infoCopied: "Infos de l’app copiées.",
             linkCopied: "Impossible d’ouvrir le formulaire. Son adresse a été copiée : collez-la dans un navigateur.",
@@ -138,6 +152,8 @@ struct ReportText: Equatable {
             build: "Build",
             system: "System",
             device: "Gerät",
+            errorCodes: "Fehlercode",
+            storage: "Freier Speicher",
             done: "Fertig",
             infoCopied: "App-Infos kopiert.",
             linkCopied: "Das Formular ließ sich nicht öffnen. Die Adresse wurde kopiert. Füge sie in einen Browser ein.",

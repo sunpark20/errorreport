@@ -4,21 +4,20 @@ import SwiftUI
 @MainActor
 public struct ReportSupportSheet: View {
     private let target: ReportTarget
-    private let diagnostics: String?
+    // Read once, so what is shown is what is sent.
+    private let metadata: ReportMetadata
     private let text: ReportText
 
     @Environment(\.dismiss) private var dismiss
     @State private var message: String?
 
-    /// - Parameter language: Pass the chosen code (`ko`, `zh-Hans`) only when the app has its own language setting. nil follows the app's language.
-    public init(target: ReportTarget, diagnostics: String? = nil, language: String? = nil) {
+    /// - Parameters:
+    ///   - errorCodes: Codes only, such as `11`. Never messages or raw logs. They are shown here and filled into the form.
+    ///   - language: Pass the chosen code (`ko`, `zh-Hans`) only when the app has its own language setting. nil follows the app's language.
+    public init(target: ReportTarget, diagnostics: String? = nil, errorCodes: [String] = [], language: String? = nil) {
         self.target = target
-        self.diagnostics = diagnostics
+        metadata = .current(diagnostics: diagnostics, errorCodes: errorCodes)
         text = .words(for: language)
-    }
-
-    private var metadata: ReportMetadata {
-        .current(diagnostics: diagnostics)
     }
 
     public var body: some View {
@@ -45,7 +44,13 @@ public struct ReportSupportSheet: View {
                     LabeledContent(text.build, value: metadata.build)
                     LabeledContent(text.system, value: metadata.os)
                     LabeledContent(text.device, value: metadata.device)
-                    if let diagnostics, !diagnostics.isEmpty {
+                    if let errorCodes = metadata.errorCodes {
+                        LabeledContent(text.errorCodes, value: errorCodes)
+                    }
+                    if let storage = metadata.storage {
+                        LabeledContent(text.storage, value: storage)
+                    }
+                    if let diagnostics = metadata.diagnostics, !diagnostics.isEmpty {
                         Text(diagnostics)
                             .font(.caption.monospaced())
                             .textSelection(.enabled)
@@ -94,7 +99,9 @@ public struct ReportSupportSheet: View {
             "OS: \(metadata.os)",
             "Device: \(metadata.device)",
         ]
-        if let diagnostics, !diagnostics.isEmpty {
+        if let errorCodes = metadata.errorCodes { lines.append("Error codes: \(errorCodes)") }
+        if let storage = metadata.storage { lines.append("Free space: \(storage)") }
+        if let diagnostics = metadata.diagnostics, !diagnostics.isEmpty {
             lines.append("Diagnostics: \(diagnostics)")
         }
         return lines.joined(separator: "\n")

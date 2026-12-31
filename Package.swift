@@ -13,7 +13,7 @@ let package = Package(
         .library(name: "ReportKitUI", targets: ["ReportKitUI"]),
     ],
     targets: [
-        .target(name: "ReportKit"),
+        .target(name: "ReportKit", resources: [.copy("PrivacyInfo.xcprivacy")]),
         .target(name: "ReportKitUI", dependencies: ["ReportKit"]),
         .testTarget(name: "ReportKitTests", dependencies: ["ReportKit", "ReportKitUI"]),
     ]

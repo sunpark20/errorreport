@@ -36,4 +36,26 @@ final class ReportFormLinkTests: XCTestCase {
         let link = try XCTUnwrap(ReportTargets.gnomon.report(metadata: metadata))
         XCTAssertTrue(link.url.absoluteString.contains("version=1.0%2B2%20%26%20beta&"))
     }
+
+    func testModelIsSentToTheForm() throws {
+        let metadata = ReportMetadata(version: "1", build: "1", os: "iOS 18.6", device: "iPhone 13 mini")
+        let link = try XCTUnwrap(ReportTargets.book.report(metadata: metadata))
+        XCTAssertEqual(try query(link)["device"], "iPhone 13 mini")
+        XCTAssertNil(link.url.fragment)
+    }
+
+    func testErrorCodesAndFreeSpaceStayOutOfTheQuery() throws {
+        let metadata = ReportMetadata(
+            version: "1", build: "1", os: "iOS 18.6", device: "iPhone",
+            errorCodes: ["11", " 11 ", "", "a+b&c"], storage: "12.3GB"
+        )
+        let link = try XCTUnwrap(ReportTargets.book.report(metadata: metadata))
+        XCTAssertEqual(Set(try query(link).keys), ["app", "version", "build", "os", "device"])
+        XCTAssertTrue(link.url.absoluteString.hasSuffix("#errors=11,%20a%2Bb%26c&storage=12.3GB"), link.url.absoluteString)
+    }
+
+    func testErrorCodesAreLimited() {
+        let metadata = ReportMetadata(version: "", build: "", os: "", device: "", errorCodes: (1...9).map(String.init))
+        XCTAssertEqual(metadata.errorCodes, "1, 2, 3, 4, 5")
+    }
 }

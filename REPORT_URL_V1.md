@@ -10,12 +10,18 @@ https://ninjaturtle.win/report
 &version={version}
 &build={build}
 &os={os}
-&device={device}
+&device={model}
+#errors={codes}
+&storage={free-space}
 ```
 
 - 새로 내는 앱은 모두 이 주소를 연다. 로그인이 필요 없고 보낸 내용은 공개되지 않는다.
 - `app`은 `shipping.yml`의 `app.id`다. 틀려도 양식은 열리고 앱만 선택되지 않으므로, 열어서 앱이 골라져 있는지 확인한다.
 - 양식에 `diagnostics` 칸은 없다. 보내지 않는다.
+- `device`는 `iPhone 13 mini`처럼 기종을 보낸다. 이름을 모르는 새 기기는 코드(`iPhone99,1`)를 그대로 보낸다. Mac은 `Mac`이다. 기종은 비공개인 이 양식에만 보낸다.
+- `errors`는 오류 번호만 쉼표로 이어 보낸다(다섯 개, 120자까지). 오류 메시지와 원본 로그는 넣지 않는다. 없으면 뺀다.
+- `storage`는 `12.3GB`처럼 남은 저장 공간이다. iPhone과 iPad만 보내고, 읽지 못하면 뺀다.
+- `errors`와 `storage`는 반드시 `#` 뒤에 둔다. `?` 뒤에 두면 사용자가 보내기 전에 서버에 닿아, Apple이 저장 공간을 읽게 허락한 까닭(7D9E.1)과 처리방침에 어긋난다. ReportKit을 쓰지 않는 앱이 `storage`를 보내려면 자기 `PrivacyInfo.xcprivacy`에 그 까닭을 적는다.
 - 값의 규칙은 아래 GitHub URL과 같다. `+`는 `%2B`로 바꾼다(양식이 빈칸으로 읽는다).
 
 ## GitHub URL (이미 설치된 앱)
@@ -33,6 +39,7 @@ https://github.com/sunpark20/errorreport/issues/new
 - 모든 값은 UTF-8 percent-encoding한다.
 - 앱별 폼의 필드 ID는 `version`, `build`, `os`, `device`, `diagnostics`로 고정한다.
 - `labels=`와 `body=` 쿼리는 사용하지 않는다. 라벨은 폼의 top-level `labels`에서 지정한다.
+- `device`는 `iPhone`처럼 일반 종류만 보낸다. 누구나 보는 곳이다.
 - `diagnostics`는 200자 이하의 비식별 요약만 허용한다.
 - 앱 버전이나 OS를 읽지 못하면 빈 문자열 대신 `unknown`을 사용한다.
 - 전화번호, 이메일, 사용자 파일 경로, 기기 이름·시리얼, 원본 로그는 자동 입력하지 않는다.
