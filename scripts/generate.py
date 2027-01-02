@@ -27,8 +27,9 @@ DEFAULT_EXTRA_MANIFESTS = (
     REPOSITORY_ROOT.parents[1] / "1. myapp" / "myword" / "shipping.yml",
     REPOSITORY_ROOT.parents[1] / "1. myapp" / "vbt" / "shipping.yml",
     REPOSITORY_ROOT.parents[1] / "1. myapp" / "ytdi" / "shipping.yml",
+    REPOSITORY_ROOT.parents[1] / "koreamap" / "Korea3D" / "shipping.yml",
 )
-EXTRA_APP_IDS = frozenset({"centuryiris", "longscreenshot", "musktalks", "recallbox", "rostersnap", "vbt", "ytdi"})
+EXTRA_APP_IDS = frozenset({"centuryiris", "korea3d", "longscreenshot", "musktalks", "recallbox", "rostersnap", "vbt", "ytdi"})
 EXPECTED_APP_IDS = frozenset(
     {
         "airmouse",

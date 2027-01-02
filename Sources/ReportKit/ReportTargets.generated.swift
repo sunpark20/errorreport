@@ -63,6 +63,12 @@ public enum ReportTargets {
         template: "gnomon-bug.yml"
     )
 
+    public static let korea3d = ReportTarget(
+        appID: "korea3d",
+        displayName: "THE KOREA: 3D Landmark Map",
+        template: "korea3d-bug.yml"
+    )
+
     public static let longscreenshot = ReportTarget(
         appID: "longscreenshot",
         displayName: "LongScreenshot",
@@ -158,6 +164,7 @@ public enum ReportTargets {
         earth,
         eatwater,
         gnomon,
+        korea3d,
         longscreenshot,
         memoryPalace,
         musktalks,
@@ -186,6 +193,7 @@ public enum ReportTargets {
         case "earth": return earth
         case "eatwater": return eatwater
         case "gnomon": return gnomon
+        case "korea3d": return korea3d
         case "longscreenshot": return longscreenshot
         case "memory-palace": return memoryPalace
         case "musktalks": return musktalks

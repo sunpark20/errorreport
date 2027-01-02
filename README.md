@@ -16,6 +16,7 @@ This repository is the public bug-reporting hub for apps published by Sunguk.
 - [Earth: World Time & Sky 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=earth-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [The Frog That Drinks Water 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=eatwater-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [Gnomon 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=gnomon-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
+- [THE KOREA: 3D Landmark Map 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=korea3d-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [LongScreenshot 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=longscreenshot-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [기억의궁전 뇌모닉 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=memory-palace-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)
 - [Musk Talks 버그 신고 / Bug report](https://github.com/sunpark20/errorreport/issues/new?template=musktalks-bug.yml&version=unknown&build=unknown&os=unknown&device=unknown&diagnostics=unknown)

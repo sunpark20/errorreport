@@ -8,6 +8,7 @@ app:coinflip
 app:earth
 app:eatwater
 app:gnomon
+app:korea3d
 app:longscreenshot
 app:memory-palace
 app:musktalks
